@@ -1,14 +1,14 @@
 1:"$Sreact.fragment"
 2:"/afea-demo/_next/static/chunks/0cw9vt3r1fa9z.js"
-3:"/afea-demo/_next/static/chunks/0ejt1a324dd-h.js"
-4:"/afea-demo/_next/static/chunks/1peq1jh08e225.js"
-5:"/afea-demo/_next/static/chunks/38-36zntli24i.js"
+3:"/afea-demo/_next/static/chunks/3dwqwagi9hgiq.js"
+4:"/afea-demo/_next/static/chunks/3302p_8wa39c4.js"
+5:"/afea-demo/_next/static/chunks/0la79k_llzhfq.js"
 6:I[27748,["$2","$3","$4","$5"],"FONT_SCRIPT"]
 7:I[95543,["$2","$3","$4","$5"],"AuthProvider"]
 8:I[1212,["$2","$3","$4","$5"],"Header"]
 9:I[71877,["$2","$3","$4","$5"],"default"]
 a:I[7580,["$2","$3","$4","$5"],"default"]
-b:"/afea-demo/_next/static/chunks/3iv8kzhvetn_4.js"
+b:"/afea-demo/_next/static/chunks/2pwcs_mnshkxy.js"
 c:I[64413,["$2","$3","$4","$5","$b"],"DemoNotFound"]
 d:I[48064,["$2","$3","$4","$5","$b"],""]
 e:I[59672,["$2","$3","$4","$5"],"SwRegister"]
@@ -20,7 +20,7 @@ f:I[57474,["$2","$3","$4","$5"],"DemoBar"]
 1b:"MetadataBoundary"
 1c:I[60535,["$2","$3","$4","$5"],"$1b"]
 1e:I[9961,["$2","$3","$4","$5"],"default",1]
-:HL["/afea-demo/_next/static/chunks/032t65bwhi8y0.css","style"]
+:HL["/afea-demo/_next/static/chunks/23iufymckzokv.css","style"]
 :HL["/afea-demo/_next/static/media/1f5d786b20a99255-s.p.0iritm8hg8q1a.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/afea-demo/_next/static/media/35a31ebad3e15f14-s.p.0c7ha31nuacbu.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/afea-demo/_next/static/media/3b5f3cdc08f76084-s.p.2vs72h_x6qrve.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -30,11 +30,11 @@ f:I[57474,["$2","$3","$4","$5"],"DemoBar"]
 :HL["/afea-demo/_next/static/media/8a0c322f60e47dd1-s.p.3ihiqn4pviisd.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/afea-demo/_next/static/media/941d061a2bd9e7fe-s.p.3ik2qu-u9tgho.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 11:X
-13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/afea-demo/_next/static/chunks/374aevbpm0dnm.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/afea-demo/_next/static/chunks/2rkejjksr17bh.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
 12:[["children",{"s":{"n":"slug","t":"d","k":"pediatrics-demo0","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$La",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$11"},"c":"$Q13"}]]
 10:[["children",{"s":"doctors","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$La",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$11"},"c":"$Q12"}]]
-0:{"P":null,"c":["","doctors","pediatrics-demo0",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/afea-demo/_next/static/chunks/032t65bwhi8y0.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/afea-demo/_next/static/chunks/0cw9vt3r1fa9z.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/afea-demo/_next/static/chunks/0ejt1a324dd-h.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/afea-demo/_next/static/chunks/1peq1jh08e225.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/afea-demo/_next/static/chunks/38-36zntli24i.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ar","dir":"rtl","className":"a4cApa_variable","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$6"}}]}],["$","body",null,{"className":"min-h-dvh font-sans antialiased pb-16","children":["$","$L7",null,{"children":[["$","$L8",null,{}],["$","main",null,{"children":["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$La",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$Lc",null,{"fallback":["$","div",null,{"className":"mx-auto max-w-md px-4 py-20 text-center","children":[["$","h1",null,{"className":"text-2xl font-bold","children":"الصفحة غير موجودة"}],["$","$Ld",null,{"href":"/","className":"mt-4 inline-block font-semibold text-brand-700","children":"الرجوع للرئيسية"}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}],["$","$Lf",null,{}]]}]}]]}]]}],"p":false,"v":null},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/afea-demo/_next/static/chunks/032t65bwhi8y0.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"FcAUZp_lENZ0fQpeXMIXt"}
-1f:"/afea-demo/_next/static/chunks/374aevbpm0dnm.js"
+0:{"P":null,"c":["","doctors","pediatrics-demo0",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/afea-demo/_next/static/chunks/23iufymckzokv.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/afea-demo/_next/static/chunks/0cw9vt3r1fa9z.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/afea-demo/_next/static/chunks/3dwqwagi9hgiq.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/afea-demo/_next/static/chunks/3302p_8wa39c4.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/afea-demo/_next/static/chunks/0la79k_llzhfq.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ar","dir":"rtl","className":"a4cApa_variable","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$6"}}]}],["$","body",null,{"className":"min-h-dvh font-sans antialiased pb-16","children":["$","$L7",null,{"children":[["$","$L8",null,{}],["$","main",null,{"children":["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$La",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$Lc",null,{"fallback":["$","div",null,{"className":"mx-auto max-w-md px-4 py-20 text-center","children":[["$","h1",null,{"className":"text-2xl font-bold","children":"الصفحة غير موجودة"}],["$","$Ld",null,{"href":"/","className":"mt-4 inline-block font-semibold text-brand-700","children":"الرجوع للرئيسية"}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}],["$","$Lf",null,{}]]}]}]]}]]}],"p":false,"v":null},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/afea-demo/_next/static/chunks/23iufymckzokv.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"JkkS_2C3nIVQ4K7w4CKxx"}
+1f:"/afea-demo/_next/static/chunks/2rkejjksr17bh.js"
 20:"DoctorProfileDemo"
 21:I[21156,["$2","$3","$4","$5","$1f"],"$20"]
 11:C
