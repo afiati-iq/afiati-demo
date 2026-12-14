@@ -1,4 +1,4 @@
-:HL["/afea-demo/_next/static/chunks/23iufymckzokv.css","style"]
+:HL["/afea-demo/_next/static/chunks/0ep31ku5m79ou.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"JkkS_2C3nIVQ4K7w4CKxx","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"UDI7-qpnssixdrkEtuAqY","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
