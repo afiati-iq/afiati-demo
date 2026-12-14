@@ -1,41 +1,47 @@
 1:"$Sreact.fragment"
-2:"/afea-demo/_next/static/chunks/2844whl5kbr8v.js"
-3:"/afea-demo/_next/static/chunks/1oa8ou5qk7m3b.js"
-4:"/afea-demo/_next/static/chunks/238c_nf0p3_vy.js"
-5:I[95543,["$2","$3","$4"],"AuthProvider"]
-6:I[1212,["$2","$3","$4"],"Header"]
-7:I[71877,["$2","$3","$4"],"default"]
-8:I[7580,["$2","$3","$4"],"default"]
-9:"/afea-demo/_next/static/chunks/3iv8kzhvetn_4.js"
-a:I[64413,["$2","$3","$4","$9"],"DemoNotFound"]
-b:I[48064,["$2","$3","$4"],""]
-c:I[59672,["$2","$3","$4"],"SwRegister"]
-d:I[57474,["$2","$3","$4"],"DemoBar"]
-1b:"ViewportBoundary"
-1c:I[60535,["$2","$3","$4"],"$1b"]
-1d:"MetadataBoundary"
-1e:I[60535,["$2","$3","$4"],"$1d"]
-1f:"$Sreact.suspense"
-20:I[85026,["$2","$3","$4"],"IconMark"]
-:HL["/afea-demo/_next/static/chunks/0z63pcbon3te1.css","style"]
-f:X
-12:X
-12:C
-13:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","article",null,{"className":"mx-auto max-w-3xl px-4 py-10 leading-8 text-ink [&_h2]:mb-2 [&_h2]:mt-8 [&_h2]:text-lg [&_h2]:font-bold [&_li]:ms-5 [&_li]:list-disc [&_p]:mb-3 [&_ul]:mb-3 [&_ul]:space-y-1","children":[["$","h1",null,{"className":"text-2xl font-bold sm:text-3xl","children":"شروط الاستخدام"}],["$","p",null,{"className":"mt-2 text-sm text-muted","children":["آخر تحديث: ","كانون الأول 2026"]}],[["$","p",null,{"children":"باستخدامك عافيتي فأنت توافق على هذه الشروط. اقرأها، وهي مكتوبة ببساطة."}],["$","div",null,{"className":"my-5 rounded-2xl border border-red-200 bg-red-50 p-4 text-red-900","children":[["$","b",null,{"children":"عافيتي ليست للحالات الطارئة."}]," في الطوارئ اتصل بالإسعاف ",["$","span",null,{"className":"ltr-nums font-bold","children":"122"}]," أو توجه لأقرب مستشفى."]}],["$","h2",null,{"children":"ما هي عافيتي"}],["$","p",null,{"children":"منصة تربطك بالأطباء لحجز موعد. نحن لا نقدم استشارة أو علاجاً طبياً، والطبيب وحده مسؤول عن الخدمة الطبية وأجورها."}],["$","h2",null,{"children":"الحساب"}],["$","ul",null,{"children":[["$","li",null,{"children":"تدخل برقم هاتفك العراقي ورمز يصلك على واتساب. لا تعطِ الرمز لأحد، وموظفو عافيتي لا يطلبونه أبداً."}],["$","li",null,{"children":"أنت مسؤول عن صحة معلوماتك ومعلومات أفراد عائلتك الذين تحجز لهم."}]]}],["$","h2",null,{"children":"الحجز"}],["$","ul",null,{"children":[["$","li",null,{"children":"الحجز بموعد محدد في وقت متاح من جدول الطبيب، ولا يمكن حجز نفس الوقت مرتين."}],["$","li",null,{"children":"يصلك تذكير على واتساب قبل الموعد بنصف ساعة."}],["$","li",null,{"children":"إذا مرّ وقت الموعد ولم تُسجَّل حالتك في العيادة، يُلغى الموعد تلقائياً."}],["$","li",null,{"children":"قد تلغي العيادة الموعد لظرف طارئ أو إجازة، وسنبلغك فوراً لتحجز موعداً آخر."}],["$","li",null,{"children":"الحجز مجاني للمريض. أجور الكشف تُدفع في العيادة حسب ما يحدده الطبيب."}],["$","li",null,{"children":"تكرار الحجز دون حضور، أو الحجز بأسماء غير حقيقية، قد يؤدي لإيقاف الحساب."}]]}],["$","h2",null,{"children":"الأطباء"}],["$","ul",null,{"children":[["$","li",null,{"children":"يظهر الطبيب للمرضى بعد تحقق الإدارة من وثائقه، ويتعهد بأن معلوماته صحيحة وترخيصه سارٍ."}],["$","li",null,{"children":"الاشتراك شهري بالسعر المعلن في لوحة الطبيب، ويُدفع للإدارة. لا يتجدد تلقائياً، ويصلك تنبيه قبل انتهائه."}],["$","li",null,{"children":"الطبيب مسؤول عن الالتزام بمواعيده وعن تصرفات سكرتيره داخل المنصة."}],["$","li",null,{"children":"للإدارة إيقاف أو إخفاء أي طبيب يقدّم معلومات خاطئة أو يسيء للمرضى."}]]}],["$","h2",null,{"children":"الاستخدام المقبول"}],["$","p",null,{"children":"يُمنع انتحال الشخصية، أو محاولة الوصول لبيانات الآخرين، أو إساءة استخدام الخدمة. يحق لنا إيقاف أي حساب يخالف ذلك."}],["$","h2",null,{"children":"الخصوصية"}],["$","p",null,{"children":["كيف نتعامل مع معلوماتك موضّح في ",["$","$Lb",null,{"href":"/privacy","className":"text-brand-700 underline","children":"سياسة الخصوصية"}],"."]}],["$","h2",null,{"children":"المسؤولية"}],["$","p",null,{"children":"نبذل جهدنا لتعمل الخدمة دائماً، لكن قد يحدث توقف أو تأخر في رسائل واتساب. لا نتحمل مسؤولية القرار الطبي أو نتيجة العلاج."}],"$L14","$L15","$L16","$L17"]]}],"$L18"],null,"$L19"]}],"p":"$@1a","v":null,"s":"$f"}}]]
-10:[["children",{"s":"terms","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@11","v":"$12","s":"$f"},"c":"$Q13"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/afea-demo/_next/static/chunks/0z63pcbon3te1.css","precedence":"next"}],["$","script","script-0",{"src":"/afea-demo/_next/static/chunks/2844whl5kbr8v.js","async":true}],["$","script","script-1",{"src":"/afea-demo/_next/static/chunks/1oa8ou5qk7m3b.js","async":true}],["$","script","script-2",{"src":"/afea-demo/_next/static/chunks/238c_nf0p3_vy.js","async":true}]],["$","html",null,{"lang":"ar","dir":"rtl","className":"a4cApa_variable","children":["$","body",null,{"className":"min-h-dvh font-sans antialiased pb-16","children":["$","$L5",null,{"children":[["$","$L6",null,{}],["$","main",null,{"children":["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}],"notFound":[["$","$La",null,{"fallback":["$","div",null,{"className":"mx-auto max-w-md px-4 py-20 text-center","children":[["$","h1",null,{"className":"text-2xl font-bold","children":"الصفحة غير موجودة"}],["$","$Lb",null,{"href":"/","className":"mt-4 inline-block font-semibold text-brand-700","children":"الرجوع للرئيسية"}]]}]}],[]]}]}],["$","$Lc",null,{}],["$","$Ld",null,{}]]}]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#217a71"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"شروط الاستخدام | عافيتي"}],["$","meta","1",{"name":"description","content":"منصة عافيتي لحجز مواعيد الأطباء في العراق. ابدأ من الكوت — واسط."}],["$","meta","2",{"name":"application-name","content":"عافيتي AFEA"}],["$","link","3",{"rel":"manifest","href":"/afea-demo/manifest.webmanifest"}],["$","meta","4",{"name":"robots","content":"noindex, nofollow"}],["$","meta","5",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","6",{"name":"apple-mobile-web-app-title","content":"عافيتي"}],["$","meta","7",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","8",{"rel":"icon","href":"/afea-demo/icons/favicon-32.png","sizes":"32x32"}],["$","link","9",{"rel":"icon","href":"/afea-demo/icons/icon.svg","type":"image/svg+xml"}],["$","link","10",{"rel":"apple-touch-icon","href":"/afea-demo/icons/apple-touch-icon.png"}],["$","$L20","11",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@21","v":null,"s":"$f"}},"u":"$@22","b":"uNx5o0rdzpGqEXyj9AI6o"}
-23:I[60535,["$2","$3","$4"],"OutletBoundary"]
-14:["$","h2",null,{"children":"التعديلات والقانون"}]
-15:["$","p",null,{"children":"قد نعدّل هذه الشروط وسننبهك بالتغييرات المهمة. تخضع هذه الشروط لقوانين جمهورية العراق."}]
-16:["$","h2",null,{"children":"التواصل"}]
-17:["$","p",null,{"children":[null," لأي سؤال أو شكوى."]}]
-18:["$","footer",null,{"className":"border-t border-line py-8 text-center text-sm text-muted","children":[["$","nav",null,{"className":"mb-3 flex flex-wrap items-center justify-center gap-x-5 gap-y-2","children":[["$","$Lb",null,{"href":"/privacy","className":"hover:text-brand-700","children":"سياسة الخصوصية"}],["$","$Lb",null,{"href":"/terms","className":"hover:text-brand-700","children":"شروط الاستخدام"}],null]}],"© عافيتي AFEA — العراق"]}]
-19:["$","$L23",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@24"}]}]
-f:300
-24:null
-22:true
-f:C
-11:"$undefined"
-e:"$undefined"
-21:"$undefined"
-1a:"$undefined"
+2:"/afea-demo/_next/static/chunks/0cw9vt3r1fa9z.js"
+3:"/afea-demo/_next/static/chunks/0ejt1a324dd-h.js"
+4:"/afea-demo/_next/static/chunks/1peq1jh08e225.js"
+5:"/afea-demo/_next/static/chunks/38-36zntli24i.js"
+6:I[27748,["$2","$3","$4","$5"],"FONT_SCRIPT"]
+7:I[95543,["$2","$3","$4","$5"],"AuthProvider"]
+8:I[1212,["$2","$3","$4","$5"],"Header"]
+9:I[71877,["$2","$3","$4","$5"],"default"]
+a:I[7580,["$2","$3","$4","$5"],"default"]
+b:"/afea-demo/_next/static/chunks/3iv8kzhvetn_4.js"
+c:I[64413,["$2","$3","$4","$5","$b"],"DemoNotFound"]
+d:I[48064,["$2","$3","$4","$5"],""]
+e:I[59672,["$2","$3","$4","$5"],"SwRegister"]
+f:I[57474,["$2","$3","$4","$5"],"DemoBar"]
+20:"ViewportBoundary"
+21:I[60535,["$2","$3","$4","$5"],"$20"]
+22:"MetadataBoundary"
+23:I[60535,["$2","$3","$4","$5"],"$22"]
+24:"$Sreact.suspense"
+25:I[85026,["$2","$3","$4","$5"],"IconMark"]
+:HL["/afea-demo/_next/static/chunks/032t65bwhi8y0.css","style"]
+11:X
+14:X
+14:C
+15:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","article",null,{"className":"mx-auto max-w-3xl px-4 py-10 leading-8 text-ink [&_h2]:mb-2 [&_h2]:mt-8 [&_h2]:text-lg [&_h2]:font-bold [&_li]:ms-5 [&_li]:list-disc [&_p]:mb-3 [&_ul]:mb-3 [&_ul]:space-y-1","children":[["$","h1",null,{"className":"text-2xl font-bold sm:text-3xl","children":"شروط الاستخدام"}],["$","p",null,{"className":"mt-2 text-sm text-muted","children":["آخر تحديث: ","كانون الأول 2026"]}],[["$","p",null,{"children":"باستخدامك عافيتي فأنت توافق على هذه الشروط. اقرأها، وهي مكتوبة ببساطة."}],["$","div",null,{"className":"my-5 rounded-2xl border border-red-200 bg-red-50 p-4 text-red-900","children":[["$","b",null,{"children":"عافيتي ليست للحالات الطارئة."}]," في الطوارئ اتصل بالإسعاف ",["$","span",null,{"className":"ltr-nums font-bold","children":"122"}]," أو توجه لأقرب مستشفى."]}],["$","h2",null,{"children":"ما هي عافيتي"}],["$","p",null,{"children":"منصة تربطك بالأطباء لحجز موعد. نحن لا نقدم استشارة أو علاجاً طبياً، والطبيب وحده مسؤول عن الخدمة الطبية وأجورها."}],["$","h2",null,{"children":"الحساب"}],["$","ul",null,{"children":[["$","li",null,{"children":"تدخل برقم هاتفك العراقي ورمز يصلك على واتساب. لا تعطِ الرمز لأحد، وموظفو عافيتي لا يطلبونه أبداً."}],["$","li",null,{"children":"أنت مسؤول عن صحة معلوماتك ومعلومات أفراد عائلتك الذين تحجز لهم."}]]}],["$","h2",null,{"children":"الحجز"}],["$","ul",null,{"children":[["$","li",null,{"children":"الحجز بموعد محدد في وقت متاح من جدول الطبيب، ولا يمكن حجز نفس الوقت مرتين."}],["$","li",null,{"children":"يصلك تذكير على واتساب قبل الموعد بنصف ساعة."}],["$","li",null,{"children":"إذا مرّ وقت الموعد ولم تُسجَّل حالتك في العيادة، يُلغى الموعد تلقائياً."}],["$","li",null,{"children":"قد تلغي العيادة الموعد لظرف طارئ أو إجازة، وسنبلغك فوراً لتحجز موعداً آخر."}],["$","li",null,{"children":"الحجز مجاني للمريض. أجور الكشف تُدفع في العيادة حسب ما يحدده الطبيب."}],["$","li",null,{"children":"تكرار الحجز دون حضور، أو الحجز بأسماء غير حقيقية، قد يؤدي لإيقاف الحساب."}]]}],["$","h2",null,{"children":"الأطباء"}],["$","ul",null,{"children":[["$","li",null,{"children":"يظهر الطبيب للمرضى بعد تحقق الإدارة من وثائقه، ويتعهد بأن معلوماته صحيحة وترخيصه سارٍ."}],["$","li",null,{"children":"الاشتراك شهري بالسعر المعلن في لوحة الطبيب، ويُدفع للإدارة. لا يتجدد تلقائياً، ويصلك تنبيه قبل انتهائه."}],["$","li",null,{"children":"الطبيب مسؤول عن الالتزام بمواعيده وعن تصرفات سكرتيره داخل المنصة."}],["$","li",null,{"children":"للإدارة إيقاف أو إخفاء أي طبيب يقدّم معلومات خاطئة أو يسيء للمرضى."}]]}],["$","h2",null,{"children":"الاستخدام المقبول"}],["$","p",null,{"children":"يُمنع انتحال الشخصية، أو محاولة الوصول لبيانات الآخرين، أو إساءة استخدام الخدمة. يحق لنا إيقاف أي حساب يخالف ذلك."}],["$","h2",null,{"children":"الخصوصية"}],"$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c"]]}],"$L1d"],null,"$L1e"]}],"p":"$@1f","v":null,"s":"$11"}}]]
+12:[["children",{"s":"terms","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}],"p":"$@13","v":"$14","s":"$11"},"c":"$Q15"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/afea-demo/_next/static/chunks/032t65bwhi8y0.css","precedence":"next"}],["$","script","script-0",{"src":"/afea-demo/_next/static/chunks/0cw9vt3r1fa9z.js","async":true}],["$","script","script-1",{"src":"/afea-demo/_next/static/chunks/0ejt1a324dd-h.js","async":true}],["$","script","script-2",{"src":"/afea-demo/_next/static/chunks/1peq1jh08e225.js","async":true}],["$","script","script-3",{"src":"/afea-demo/_next/static/chunks/38-36zntli24i.js","async":true}]],["$","html",null,{"lang":"ar","dir":"rtl","className":"a4cApa_variable","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$6"}}]}],["$","body",null,{"className":"min-h-dvh font-sans antialiased pb-16","children":["$","$L7",null,{"children":[["$","$L8",null,{}],["$","main",null,{"children":["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}],"notFound":[["$","$Lc",null,{"fallback":["$","div",null,{"className":"mx-auto max-w-md px-4 py-20 text-center","children":[["$","h1",null,{"className":"text-2xl font-bold","children":"الصفحة غير موجودة"}],["$","$Ld",null,{"href":"/","className":"mt-4 inline-block font-semibold text-brand-700","children":"الرجوع للرئيسية"}]]}]}],[]]}]}],["$","$Le",null,{}],["$","$Lf",null,{}]]}]}]]}]]}],"p":"$@10","v":null,"s":"$11"},"c":"$Q12"},"h":{"r":["$","$1","h",{"children":[null,["$","$L21",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#217a71"}]]}],["$","$L23",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$24",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"شروط الاستخدام | عافيتي"}],["$","meta","1",{"name":"description","content":"منصة عافيتي لحجز مواعيد الأطباء في العراق. ابدأ من الكوت — واسط."}],["$","meta","2",{"name":"application-name","content":"عافيتي AFEA"}],["$","link","3",{"rel":"manifest","href":"/afea-demo/manifest.webmanifest"}],["$","meta","4",{"name":"robots","content":"noindex, nofollow"}],["$","meta","5",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","6",{"name":"apple-mobile-web-app-title","content":"عافيتي"}],["$","meta","7",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","8",{"rel":"icon","href":"/afea-demo/icons/favicon-32.png","sizes":"32x32"}],["$","link","9",{"rel":"icon","href":"/afea-demo/icons/icon.svg","type":"image/svg+xml"}],["$","link","10",{"rel":"apple-touch-icon","href":"/afea-demo/icons/apple-touch-icon.png"}],["$","$L25","11",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@26","v":null,"s":"$11"}},"u":"$@27","b":"FcAUZp_lENZ0fQpeXMIXt"}
+28:I[27748,["$2","$3","$4","$5"],"FontSizeControl"]
+29:I[60535,["$2","$3","$4","$5"],"OutletBoundary"]
+16:["$","p",null,{"children":["كيف نتعامل مع معلوماتك موضّح في ",["$","$Ld",null,{"href":"/privacy","className":"text-brand-700 underline","children":"سياسة الخصوصية"}],"."]}]
+17:["$","h2",null,{"children":"المسؤولية"}]
+18:["$","p",null,{"children":"نبذل جهدنا لتعمل الخدمة دائماً، لكن قد يحدث توقف أو تأخر في رسائل واتساب. لا نتحمل مسؤولية القرار الطبي أو نتيجة العلاج."}]
+19:["$","h2",null,{"children":"التعديلات والقانون"}]
+1a:["$","p",null,{"children":"قد نعدّل هذه الشروط وسننبهك بالتغييرات المهمة. تخضع هذه الشروط لقوانين جمهورية العراق."}]
+1b:["$","h2",null,{"children":"التواصل"}]
+1c:["$","p",null,{"children":[null," لأي سؤال أو شكوى."]}]
+1d:["$","footer",null,{"className":"border-t border-line py-8 text-center text-sm text-muted","children":[["$","nav",null,{"className":"mb-3 flex flex-wrap items-center justify-center gap-x-5 gap-y-2","children":[["$","$Ld",null,{"href":"/privacy","className":"hover:text-brand-700","children":"سياسة الخصوصية"}],["$","$Ld",null,{"href":"/terms","className":"hover:text-brand-700","children":"شروط الاستخدام"}],null]}],["$","div",null,{"className":"mb-4 flex justify-center","children":["$","$L28",null,{"compact":true}]}],"© عافيتي AFEA — العراق"]}]
+1e:["$","$L29",null,{"children":["$","$24",null,{"name":"Next.MetadataOutlet","children":"$@2a"}]}]
+11:300
+2a:null
+27:true
+11:C
+13:"$undefined"
+10:"$undefined"
+26:"$undefined"
+1f:"$undefined"

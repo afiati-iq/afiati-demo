@@ -1,27 +1,29 @@
 1:"$Sreact.fragment"
-2:"/afea-demo/_next/static/chunks/2844whl5kbr8v.js"
-3:"/afea-demo/_next/static/chunks/1oa8ou5qk7m3b.js"
-4:"/afea-demo/_next/static/chunks/238c_nf0p3_vy.js"
-5:I[95543,["$2","$3","$4"],"AuthProvider"]
-6:I[1212,["$2","$3","$4"],"Header"]
-7:I[71877,["$2","$3","$4"],"default"]
-8:I[7580,["$2","$3","$4"],"default"]
-9:"/afea-demo/_next/static/chunks/3iv8kzhvetn_4.js"
-a:I[64413,["$2","$3","$4","$9"],"DemoNotFound"]
-b:I[48064,["$2","$3","$4","$9"],""]
-c:I[59672,["$2","$3","$4"],"SwRegister"]
-d:I[57474,["$2","$3","$4"],"DemoBar"]
-11:I[63980,["$2","$3","$4"],"ClientPageRoot"]
-12:"/afea-demo/_next/static/chunks/1e_o1sseix1ev.js"
-13:I[34947,["$2","$3","$4","$12"],"default"]
-16:I[60535,["$2","$3","$4"],"OutletBoundary"]
-17:"$Sreact.suspense"
-19:"ViewportBoundary"
-1a:I[60535,["$2","$3","$4"],"$19"]
-1c:"MetadataBoundary"
-1d:I[60535,["$2","$3","$4"],"$1c"]
-1f:I[9961,["$2","$3","$4"],"default",1]
-:HL["/afea-demo/_next/static/chunks/0z63pcbon3te1.css","style"]
+2:"/afea-demo/_next/static/chunks/0cw9vt3r1fa9z.js"
+3:"/afea-demo/_next/static/chunks/0ejt1a324dd-h.js"
+4:"/afea-demo/_next/static/chunks/1peq1jh08e225.js"
+5:"/afea-demo/_next/static/chunks/38-36zntli24i.js"
+6:I[27748,["$2","$3","$4","$5"],"FONT_SCRIPT"]
+7:I[95543,["$2","$3","$4","$5"],"AuthProvider"]
+8:I[1212,["$2","$3","$4","$5"],"Header"]
+9:I[71877,["$2","$3","$4","$5"],"default"]
+a:I[7580,["$2","$3","$4","$5"],"default"]
+b:"/afea-demo/_next/static/chunks/3iv8kzhvetn_4.js"
+c:I[64413,["$2","$3","$4","$5","$b"],"DemoNotFound"]
+d:I[48064,["$2","$3","$4","$5","$b"],""]
+e:I[59672,["$2","$3","$4","$5"],"SwRegister"]
+f:I[57474,["$2","$3","$4","$5"],"DemoBar"]
+13:I[63980,["$2","$3","$4","$5"],"ClientPageRoot"]
+14:"/afea-demo/_next/static/chunks/1zrc5zyojudgo.js"
+15:I[34947,["$2","$3","$4","$5","$14"],"default"]
+18:I[60535,["$2","$3","$4","$5"],"OutletBoundary"]
+19:"$Sreact.suspense"
+1b:"ViewportBoundary"
+1c:I[60535,["$2","$3","$4","$5"],"$1b"]
+1e:"MetadataBoundary"
+1f:I[60535,["$2","$3","$4","$5"],"$1e"]
+21:I[9961,["$2","$3","$4","$5"],"default",1]
+:HL["/afea-demo/_next/static/chunks/032t65bwhi8y0.css","style"]
 :HL["/afea-demo/_next/static/media/1f5d786b20a99255-s.p.0iritm8hg8q1a.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/afea-demo/_next/static/media/35a31ebad3e15f14-s.p.0c7ha31nuacbu.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/afea-demo/_next/static/media/3b5f3cdc08f76084-s.p.2vs72h_x6qrve.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -30,14 +32,14 @@ d:I[57474,["$2","$3","$4"],"DemoBar"]
 :HL["/afea-demo/_next/static/media/861d9be630ba44be-s.p.0da8nscnv1nkd.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/afea-demo/_next/static/media/8a0c322f60e47dd1-s.p.3ihiqn4pviisd.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/afea-demo/_next/static/media/941d061a2bd9e7fe-s.p.3ik2qu-u9tgho.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-f:X
-10:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$L11",null,{"Component":"$13","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@14","$@15"]}}],[["$","script","script-0",{"src":"/afea-demo/_next/static/chunks/1e_o1sseix1ev.js","async":true,"nonce":"$undefined"}]],["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]]}],"p":false,"v":null}}]]
-e:[["children",{"s":"appointments","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L8",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q10"}]]
-0:{"P":null,"c":["","appointments",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/afea-demo/_next/static/chunks/0z63pcbon3te1.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/afea-demo/_next/static/chunks/2844whl5kbr8v.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/afea-demo/_next/static/chunks/1oa8ou5qk7m3b.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/afea-demo/_next/static/chunks/238c_nf0p3_vy.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ar","dir":"rtl","className":"a4cApa_variable","children":["$","body",null,{"className":"min-h-dvh font-sans antialiased pb-16","children":["$","$L5",null,{"children":[["$","$L6",null,{}],["$","main",null,{"children":["$","$L7",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L8",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$La",null,{"fallback":["$","div",null,{"className":"mx-auto max-w-md px-4 py-20 text-center","children":[["$","h1",null,{"className":"text-2xl font-bold","children":"الصفحة غير موجودة"}],["$","$Lb",null,{"href":"/","className":"mt-4 inline-block font-semibold text-brand-700","children":"الرجوع للرئيسية"}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Lc",null,{}],["$","$Ld",null,{}]]}]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1a",null,{"children":"$L1b"}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":"$L1e"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$1f",[["$","link","0",{"rel":"stylesheet","href":"/afea-demo/_next/static/chunks/0z63pcbon3te1.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"uNx5o0rdzpGqEXyj9AI6o"}
-f:C
-14:{}
-15:"$10:0:1:d:r:props:children:0:props:serverProvidedParams:params"
-1b:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#217a71"}]]
-20:I[85026,["$2","$3","$4"],"IconMark"]
-18:null
-1e:[["$","title","0",{"children":"عافيتي — احجز موعدك مع طبيبك"}],["$","meta","1",{"name":"description","content":"منصة عافيتي لحجز مواعيد الأطباء في العراق. ابدأ من الكوت — واسط."}],["$","meta","2",{"name":"application-name","content":"عافيتي AFEA"}],["$","link","3",{"rel":"manifest","href":"/afea-demo/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","4",{"name":"robots","content":"noindex, nofollow"}],["$","meta","5",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","6",{"name":"apple-mobile-web-app-title","content":"عافيتي"}],["$","meta","7",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","8",{"rel":"icon","href":"/afea-demo/icons/favicon-32.png","sizes":"32x32"}],["$","link","9",{"rel":"icon","href":"/afea-demo/icons/icon.svg","type":"image/svg+xml"}],["$","link","10",{"rel":"apple-touch-icon","href":"/afea-demo/icons/apple-touch-icon.png"}],["$","$L20","11",{}]]
+11:X
+12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$L13",null,{"Component":"$15","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@16","$@17"]}}],[["$","script","script-0",{"src":"/afea-demo/_next/static/chunks/1zrc5zyojudgo.js","async":true,"nonce":"$undefined"}]],["$","$L18",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1a"}]}]]}],"p":false,"v":null}}]]
+10:[["children",{"s":"appointments","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$La",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$11"},"c":"$Q12"}]]
+0:{"P":null,"c":["","appointments",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/afea-demo/_next/static/chunks/032t65bwhi8y0.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/afea-demo/_next/static/chunks/0cw9vt3r1fa9z.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/afea-demo/_next/static/chunks/0ejt1a324dd-h.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/afea-demo/_next/static/chunks/1peq1jh08e225.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/afea-demo/_next/static/chunks/38-36zntli24i.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ar","dir":"rtl","className":"a4cApa_variable","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$6"}}]}],["$","body",null,{"className":"min-h-dvh font-sans antialiased pb-16","children":["$","$L7",null,{"children":[["$","$L8",null,{}],["$","main",null,{"children":["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$La",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$Lc",null,{"fallback":["$","div",null,{"className":"mx-auto max-w-md px-4 py-20 text-center","children":[["$","h1",null,{"className":"text-2xl font-bold","children":"الصفحة غير موجودة"}],["$","$Ld",null,{"href":"/","className":"mt-4 inline-block font-semibold text-brand-700","children":"الرجوع للرئيسية"}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}],["$","$Lf",null,{}]]}]}]]}]]}],"p":false,"v":null},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1c",null,{"children":"$L1d"}],["$","$L1f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":"$L20"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$21",[["$","link","0",{"rel":"stylesheet","href":"/afea-demo/_next/static/chunks/032t65bwhi8y0.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"FcAUZp_lENZ0fQpeXMIXt"}
+11:C
+16:{}
+17:"$12:0:1:d:r:props:children:0:props:serverProvidedParams:params"
+1d:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#217a71"}]]
+22:I[85026,["$2","$3","$4","$5"],"IconMark"]
+1a:null
+20:[["$","title","0",{"children":"عافيتي — احجز موعدك مع طبيبك"}],["$","meta","1",{"name":"description","content":"منصة عافيتي لحجز مواعيد الأطباء في العراق. ابدأ من الكوت — واسط."}],["$","meta","2",{"name":"application-name","content":"عافيتي AFEA"}],["$","link","3",{"rel":"manifest","href":"/afea-demo/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","4",{"name":"robots","content":"noindex, nofollow"}],["$","meta","5",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","6",{"name":"apple-mobile-web-app-title","content":"عافيتي"}],["$","meta","7",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","8",{"rel":"icon","href":"/afea-demo/icons/favicon-32.png","sizes":"32x32"}],["$","link","9",{"rel":"icon","href":"/afea-demo/icons/icon.svg","type":"image/svg+xml"}],["$","link","10",{"rel":"apple-touch-icon","href":"/afea-demo/icons/apple-touch-icon.png"}],["$","$L22","11",{}]]
