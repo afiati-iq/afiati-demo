@@ -8,4 +8,4 @@
 :HL["/afiati-demo/_next/static/media/8a0c322f60e47dd1-s.p.3ihiqn4pviisd.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/afiati-demo/_next/static/media/941d061a2bd9e7fe-s.p.3ik2qu-u9tgho.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"EF62K4At8Y8yhbbjCQvli","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"Pxcz80hQVLxMuFBvk9TnG","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
