@@ -1,4 +1,4 @@
-:HL["/afiati-demo/_next/static/chunks/42q6j3y1na7-c.css","style"]
+:HL["/afiati-demo/_next/static/chunks/1kgks8da6qefa.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"wSxEoRa0MMmtwcpwSxSCe","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"tHD7VW5DP83shHeynwo_r","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
