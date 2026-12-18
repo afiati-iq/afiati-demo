@@ -1,16 +1,16 @@
 1:"$Sreact.fragment"
 2:"/afiati-demo/_next/static/chunks/0cw9vt3r1fa9z.js"
-3:"/afiati-demo/_next/static/chunks/1ss4laji0x9fk.js"
-4:"/afiati-demo/_next/static/chunks/2g_xsyihtfu5n.js"
+3:"/afiati-demo/_next/static/chunks/1y75f84zwm1-w.js"
+4:"/afiati-demo/_next/static/chunks/0cir562u8rzka.js"
 5:I[27748,["$2","$3","$4"],"FONT_SCRIPT"]
 6:I[95543,["$2","$3","$4"],"AuthProvider"]
 7:I[1212,["$2","$3","$4"],"Header"]
 8:I[71877,["$2","$3","$4"],"default"]
 9:I[7580,["$2","$3","$4"],"default"]
 a:"/afiati-demo/_next/static/chunks/2tz4caedu_c2b.js"
-b:"/afiati-demo/_next/static/chunks/2fuglg1na478p.js"
+b:"/afiati-demo/_next/static/chunks/3hb-4zfbq12tr.js"
 c:I[64413,["$2","$3","$4","$a","$b"],"DemoNotFound"]
-d:I[48064,["$2","$3","$4","$a","$b"],""]
+d:I[48064,["$2","$3","$4","$b"],""]
 e:I[59672,["$2","$3","$4"],"SwRegister"]
 f:I[57474,["$2","$3","$4"],"DemoBar"]
 15:I[60535,["$2","$3","$4"],"OutletBoundary"]
@@ -20,7 +20,7 @@ f:I[57474,["$2","$3","$4"],"DemoBar"]
 1b:"MetadataBoundary"
 1c:I[60535,["$2","$3","$4"],"$1b"]
 1e:I[9961,["$2","$3","$4"],"default",1]
-:HL["/afiati-demo/_next/static/chunks/1kgks8da6qefa.css","style"]
+:HL["/afiati-demo/_next/static/chunks/2db4jjbswonkk.css","style"]
 :HL["/afiati-demo/_next/static/media/1f5d786b20a99255-s.p.0iritm8hg8q1a.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/afiati-demo/_next/static/media/35a31ebad3e15f14-s.p.0c7ha31nuacbu.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/afiati-demo/_next/static/media/3b5f3cdc08f76084-s.p.2vs72h_x6qrve.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -30,10 +30,10 @@ f:I[57474,["$2","$3","$4"],"DemoBar"]
 :HL["/afiati-demo/_next/static/media/8a0c322f60e47dd1-s.p.3ihiqn4pviisd.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/afiati-demo/_next/static/media/941d061a2bd9e7fe-s.p.3ik2qu-u9tgho.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 11:X
-13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/afiati-demo/_next/static/chunks/2fuglg1na478p.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/afiati-demo/_next/static/chunks/3hb-4zfbq12tr.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
 12:[["children",{"s":{"n":"slug","t":"d","k":"internal-demo4","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L9",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$11"},"c":"$Q13"}]]
 10:[["children",{"s":"doctors","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L9",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$11"},"c":"$Q12"}]]
-0:{"P":null,"c":["","doctors","internal-demo4",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/afiati-demo/_next/static/chunks/1kgks8da6qefa.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/afiati-demo/_next/static/chunks/0cw9vt3r1fa9z.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/afiati-demo/_next/static/chunks/1ss4laji0x9fk.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/afiati-demo/_next/static/chunks/2g_xsyihtfu5n.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ar","dir":"rtl","className":"a4cApa_variable","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$5"}}]}],["$","body",null,{"className":"min-h-dvh font-sans antialiased pb-[var(--demo-bar-h,4rem)]","children":["$","$L6",null,{"children":[["$","$L7",null,{}],["$","main",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L9",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$Lc",null,{"fallback":["$","div",null,{"className":"mx-auto max-w-md px-4 py-20 text-center","children":[["$","h1",null,{"className":"text-2xl font-bold","children":"الصفحة غير موجودة"}],["$","$Ld",null,{"href":"/","className":"mt-4 inline-block font-semibold text-brand-700","children":"الرجوع للرئيسية"}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}],["$","$Lf",null,{}]]}]}]]}]]}],"p":false,"v":null},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/afiati-demo/_next/static/chunks/1kgks8da6qefa.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"tHD7VW5DP83shHeynwo_r"}
+0:{"P":null,"c":["","doctors","internal-demo4",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/afiati-demo/_next/static/chunks/2db4jjbswonkk.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/afiati-demo/_next/static/chunks/0cw9vt3r1fa9z.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/afiati-demo/_next/static/chunks/1y75f84zwm1-w.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/afiati-demo/_next/static/chunks/0cir562u8rzka.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ar","dir":"rtl","className":"a4cApa_variable","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$5"}}]}],["$","body",null,{"className":"min-h-dvh font-sans antialiased pb-[var(--demo-bar-h,4rem)]","children":["$","$L6",null,{"children":[["$","$L7",null,{}],["$","main",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L9",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$Lc",null,{"fallback":["$","div",null,{"className":"mx-auto max-w-md px-4 py-20 text-center","children":[["$","h1",null,{"className":"text-2xl font-bold","children":"الصفحة غير موجودة"}],["$","$Ld",null,{"href":"/","className":"mt-4 inline-block font-semibold text-brand-700","children":"الرجوع للرئيسية"}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}],["$","$Lf",null,{}]]}]}]]}]]}],"p":false,"v":null},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/afiati-demo/_next/static/chunks/2db4jjbswonkk.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"uNHYhWQsZn8xWBd1p0I25"}
 1f:"DoctorProfileDemo"
 20:I[21156,["$2","$3","$4","$b"],"$1f"]
 11:C
