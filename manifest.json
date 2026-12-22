@@ -1,0 +1,37 @@
+{
+    "name": "عافيتي",
+    "short_name": "عافيتي",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#217a71",
+    "theme_color": "#217a71",
+    "description": "احجز موعدك ويا طبيبك بالكوت وواسط",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ],
+    "lang": "ar",
+    "dir": "rtl"
+}
